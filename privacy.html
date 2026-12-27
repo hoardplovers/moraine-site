@@ -22,7 +22,7 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 6 September 2026</p>
+<p class="updated">Last updated: 27 December 2026</p>
 
 <p class="lede"><strong>Moraine collects nothing.</strong> There is no Moraine account, no
 server of ours, no analytics, no advertising, no tracking and no third-party
@@ -49,6 +49,8 @@ wrote.</p>
 <ul>
     <li>Everything you capture: text, journal entries, links, photos, videos, sketches, and voice recordings with their transcripts.</li>
     <li>The titles, summaries and tags generated for you, and — if you switch it on — the feeling an entry reads as. These are produced <strong>on the device</strong> by Apple Intelligence; the content of your entries is not sent anywhere to produce them.</li>
+    <li>Questions you put to your library with Ask, and the answers. They are worked out on the device from your own entries.</li>
+    <li>Writing you haven't saved yet, with anything attached to it. It is kept on that one device, and left out of iCloud and of device backups.</li>
     <li>Voice transcription, which runs on-device using Apple's Speech framework.</li>
     <li>The semantic index that makes "search by meaning" work. It is built on-device and stored with your library.</li>
     <li>Capture context you have switched on: coordinates, a place name, a weather snapshot, the device name.</li>
@@ -68,7 +70,7 @@ that one device and nothing syncs.</p>
 
 <h2>The things that do leave your device</h2>
 
-<p>There are five, and two of them are off unless you turn them on.</p>
+<p>There are six, and three of them are off unless you turn them on.</p>
 
 <table>
     <tr>
@@ -81,15 +83,19 @@ that one device and nothing syncs.</p>
     </tr>
     <tr>
         <td><strong>"Look up films, books and music"</strong><br><em>off by default</em></td>
-        <td>When a capture names a specific work, the <strong>title alone</strong> is sent to Apple's iTunes Search API (<code>itunes.apple.com</code>) or Wikipedia (<code>en.wikipedia.org</code>) to fetch a link and cover. The title is spotted on-device first; the text of your capture is never sent. This is the only feature that tells a server anything about what you wrote, which is why it is off until you ask for it.</td>
+        <td>When a capture names a specific work, the <strong>title alone</strong> is sent to Apple's iTunes Search API (<code>itunes.apple.com</code>) or Wikipedia (<code>en.wikipedia.org</code>) to fetch a link and cover. The cover itself is loaded from their servers when you look at the entry. The title is spotted on-device first; the text of your capture is never sent. This is the only feature that tells a server anything about what you wrote, which is why it is off until you ask for it.</td>
     </tr>
     <tr>
         <td><strong>"Save location with captures"</strong><br><em>off by default</em></td>
         <td>Your coordinates are turned into a place name using Apple's MapKit, which means the coordinates go to Apple for that lookup. The place name and coordinates are then stored in your library.</td>
     </tr>
     <tr>
+        <td><strong>You tap "Use place" on a photo or video</strong></td>
+        <td>When something you attach says where it was taken, Moraine offers that place for the entry. It reads the coordinates on your device and sends them nowhere unless you tap <strong>Use place</strong>. Then they go to Apple's MapKit to find the place's name, and the name and coordinates are stored with the entry. If you don't tap it, nothing is sent.</td>
+    </tr>
+    <tr>
         <td><strong>You look at a map, or search for a place</strong></td>
-        <td>The Map screen, and the small map on an entry that has a place, are drawn from map tiles Apple serves for the area shown, so Apple sees which area was asked for. When you correct an entry's place, what you type into the place search goes to Apple's MapKit to find matches. Nothing about the entry goes with either request.</td>
+        <td>The Map screen, and the small map on an entry that has a place, are drawn from map tiles Apple serves for the area shown, so Apple sees which area was asked for. When you correct an entry's place, what you type into the place search goes to Apple's MapKit to find matches, and if you choose <strong>Use current location</strong> instead, your coordinates go there to find the place's name. Nothing about the entry goes with any of these.</td>
     </tr>
     <tr>
         <td><strong>"Save weather with captures"</strong><br><em>off by default, and needs location on</em></td>
